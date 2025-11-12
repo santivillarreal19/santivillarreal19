@@ -39,7 +39,7 @@
 - API RESTful para integración
 - Reportes y estadísticas en tiempo real
 
-[🔗 Ver repositorio](#) | [🌐 Demo en vivo](#)
+[🔗 Ver repositorio](#) 
 
 ---
 
@@ -53,7 +53,7 @@
 - Notificaciones push
 - Modo offline
 
-[🔗 Ver repositorio](#) | [📱 Descargar APK](#)
+[🔗 Ver repositorio](#) 
 
 ---
 
@@ -81,7 +81,7 @@
 - Formularios de contacto funcionales
 - Panel de administración de contenido
 
-[🔗 Ver repositorio](#) | [🌐 Ver sitio](#)
+[🔗 Ver repositorio](#)
 
 ---
 
@@ -111,7 +111,7 @@ Bases de datos: MySQL, SQL Server
 
 ## 🎯 Áreas de Expertise
 
-- 🌐 Desarrollo Web Full Stack
+- 🌐 Desarrollo Web y de aplicaciones móviles, con proyección a desarrollador Full Stack
 - 📱 Desarrollo de Aplicaciones Móviles Android
 - 💼 Aplicaciones de Escritorio
 - 🗄️ Diseño y Gestión de Bases de Datos
@@ -120,12 +120,10 @@ Bases de datos: MySQL, SQL Server
 
 ## 📫 Contacto
 
-- 📧 Email: tu-email@ejemplo.com
-- 💼 LinkedIn: [Tu Perfil](#)
-- 🐙 GitHub: [@tuusuario](#)
+- 📧 Email: santivilla19maya@gmail.com
+- 💼 LinkedIn: Santiago villarreal Maya
+- 🐙 GitHub: santivillarreal19
 
 ---
 
 ⭐ Si te gusta alguno de mis proyectos, no dudes en darle una estrella!
-
-📝 Licencia: [Especifica tu licencia]
