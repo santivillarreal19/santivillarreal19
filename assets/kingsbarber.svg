@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="KingsBarber, en desarrollo: agenda en línea para barbería. Laravel 13, Tailwind CSS y MySQL.">
+<title>KingsBarber, en desarrollo: agenda en línea para barbería. Laravel 13, Tailwind CSS y MySQL.</title>
+<defs>
+  <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#14122B"/><stop offset="1" stop-color="#221E52"/>
+  </linearGradient>
+  <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#2E2A66"/>
+  </pattern>
+  <linearGradient id="fuego" x1="0" x2="1">
+    <stop offset="0" stop-color="#FF4D3D"/><stop offset="1" stop-color="#FFC857"/>
+  </linearGradient>
+  <radialGradient id="brillo">
+    <stop offset="0" stop-color="#FF4D3D" stop-opacity=".22"/><stop offset="1" stop-color="#FF4D3D" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="marco"><rect width="1200" height="250" rx="18"/></clipPath>
+</defs>
+<style>
+text { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+.pulso { animation: late 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes late { 50% { opacity: .25; transform: scale(.6); } }
+.avance { animation: corre 1.4s linear infinite; }
+@keyframes corre { to { transform: translateX(28px); } }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+</style>
+<g clip-path="url(#marco)">
+  <rect width="1200" height="250" fill="url(#fondo)"/>
+  <rect width="1200" height="250" fill="url(#puntos)"/>
+
+  <defs>
+    <pattern id="rayas" width="28" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+      <rect width="14" height="14" fill="#FFC857"/>
+    </pattern>
+    <clipPath id="barra"><rect x="760" y="150" width="376" height="14" rx="7"/></clipPath>
+  </defs>
+  <rect width="1200" height="56" fill="#1A1740"/>
+  <rect y="56" width="1200" height="2.5" fill="#FFC857"/>
+  <text class="mono" x="32" y="35" font-size="16" font-weight="700" fill="#F3F1FF">kings_barber</text>
+  <rect x="1020" y="15" width="148" height="26" rx="13" fill="#FFC857" fill-opacity=".14" stroke="#FFC857" stroke-width="1.2"/><circle class="pulso" cx="1035" cy="28" r="4" fill="#FFC857"/><text class="mono" x="1046" y="32.5" font-size="12.5" font-weight="700" letter-spacing=".8" fill="#FFC857">EN DESARROLLO</text>
+  <text x="31" y="114" font-size="36" font-weight="800" letter-spacing="-.8" fill="#F3F1FF">KingsBarber</text>
+  <text x="32" y="146" font-size="19" font-weight="600" fill="#FFC857">Agenda en línea para barbería · cliente real</text>
+  <text x="32" y="186" font-size="19" fill="#CBC8EE">Los clientes piden un cupo desde la web y el barbero</text>
+  <text x="32" y="213" font-size="19" fill="#CBC8EE">administra su agenda desde un panel.</text>
+
+  <text class="mono" x="760" y="130" font-size="15" fill="#A9A5D6">php artisan migrate</text>
+  <rect x="760" y="150" width="376" height="14" rx="7" fill="#2A2666"/>
+  <g clip-path="url(#barra)"><rect class="avance" x="704" y="150" width="190" height="14" fill="url(#rayas)" opacity=".9"/></g>
+  <rect x="760" y="186" width="113" height="30" rx="8" fill="#2A2666"/><text class="mono" x="771" y="206" font-size="15" fill="#F3F1FF">Laravel 13</text><rect x="883" y="186" width="131" height="30" rx="8" fill="#2A2666"/><text class="mono" x="894" y="206" font-size="15" fill="#F3F1FF">Tailwind CSS</text><rect x="1024" y="186" width="68" height="30" rx="8" fill="#2A2666"/><text class="mono" x="1035" y="206" font-size="15" fill="#F3F1FF">MySQL</text>
+
+</g>
+<rect x=".75" y=".75" width="1198.5" height="248.5" rx="18" fill="none" stroke="#37336B" stroke-width="1.5"/>
+</svg>

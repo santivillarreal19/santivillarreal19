@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Stack: PHP y Laravel como principales; MySQL, MariaDB y Docker; Git, JavaScript, Tailwind CSS, HTML y CSS">
+<title>Stack: PHP y Laravel como principales; MySQL, MariaDB y Docker; Git, JavaScript, Tailwind CSS, HTML y CSS</title>
+<defs>
+  <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#14122B"/><stop offset="1" stop-color="#221E52"/>
+  </linearGradient>
+  <pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#2E2A66"/>
+  </pattern>
+  <linearGradient id="fuego" x1="0" x2="1">
+    <stop offset="0" stop-color="#FF4D3D"/><stop offset="1" stop-color="#FFC857"/>
+  </linearGradient>
+  <radialGradient id="brillo">
+    <stop offset="0" stop-color="#FF4D3D" stop-opacity=".22"/><stop offset="1" stop-color="#FF4D3D" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="marco"><rect width="1200" height="420" rx="22"/></clipPath>
+</defs>
+<style>
+text { font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+.fila { animation: llega .5s ease-out backwards; }
+@keyframes llega { from { opacity: 0; transform: translateX(-12px); } }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+</style>
+<g clip-path="url(#marco)">
+  <rect width="1200" height="420" fill="url(#fondo)"/>
+  <rect width="1200" height="420" fill="url(#puntos)"/>
+<text class="mono" x="64" y="62" font-size="17" fill="#8B93FF">mysql&gt; <tspan fill="#F3F1FF">DESCRIBE stack;</tspan></text>
+<text class="mono" x="64" y="106" font-size="13" letter-spacing="1.5" fill="#A9A5D6">TECNOLOGÍA</text>
+<text class="mono" x="600" y="106" font-size="13" letter-spacing="1.5" fill="#A9A5D6">PARA QUÉ</text>
+<text class="mono" x="1040" y="106" font-size="13" letter-spacing="1.5" fill="#A9A5D6">CLAVE</text>
+<line x1="64" y1="120" x2="1136" y2="120" stroke="#37336B" stroke-width="1.5"/>
+<g class="fila" style="animation-delay:0.15s">
+<text x="64" y="160" font-size="25" font-weight="800" fill="url(#fuego)">PHP</text>
+<text x="600" y="160" font-size="19" fill="#CBC8EE">lenguaje principal</text>
+<rect x="1040" y="139" width="62" height="28" rx="14" fill="#FFC857"/><text class="mono" x="1071" y="158" font-size="14" font-weight="700" text-anchor="middle" fill="#14122B">PRI</text>
+<line x1="64" y1="175" x2="1136" y2="175" stroke="#37336B" stroke-width="1" opacity=".55"/>
+</g>
+<g class="fila" style="animation-delay:0.27s">
+<text x="64" y="204" font-size="25" font-weight="800" fill="url(#fuego)">Laravel</text>
+<text x="600" y="204" font-size="19" fill="#CBC8EE">framework</text>
+<rect x="1040" y="183" width="62" height="28" rx="14" fill="#FFC857"/><text class="mono" x="1071" y="202" font-size="14" font-weight="700" text-anchor="middle" fill="#14122B">PRI</text>
+<line x1="64" y1="219" x2="1136" y2="219" stroke="#37336B" stroke-width="1" opacity=".55"/>
+</g>
+<g class="fila" style="animation-delay:0.39s">
+<text x="64" y="248" font-size="21" font-weight="600" fill="#F3F1FF">MySQL · MariaDB</text>
+<text x="600" y="248" font-size="19" fill="#CBC8EE">diseño y manejo de bases de datos</text>
+<rect x="1040" y="227" width="62" height="28" rx="14" fill="none" stroke="#8B93FF" stroke-width="1.5"/><text class="mono" x="1071" y="246" font-size="14" font-weight="700" text-anchor="middle" fill="#8B93FF">MUL</text>
+<line x1="64" y1="263" x2="1136" y2="263" stroke="#37336B" stroke-width="1" opacity=".55"/>
+</g>
+<g class="fila" style="animation-delay:0.51s">
+<text x="64" y="292" font-size="21" font-weight="600" fill="#F3F1FF">Docker</text>
+<text x="600" y="292" font-size="19" fill="#CBC8EE">contenedores y despliegue</text>
+<rect x="1040" y="271" width="62" height="28" rx="14" fill="none" stroke="#8B93FF" stroke-width="1.5"/><text class="mono" x="1071" y="290" font-size="14" font-weight="700" text-anchor="middle" fill="#8B93FF">MUL</text>
+<line x1="64" y1="307" x2="1136" y2="307" stroke="#37336B" stroke-width="1" opacity=".55"/>
+</g>
+<g class="fila" style="animation-delay:0.63s">
+<text x="64" y="336" font-size="21" font-weight="600" fill="#F3F1FF">Git</text>
+<text x="600" y="336" font-size="19" fill="#CBC8EE">control de versiones</text>
+<text class="mono" x="1071" y="334" font-size="14" text-anchor="middle" fill="#A9A5D6">—</text>
+<line x1="64" y1="351" x2="1136" y2="351" stroke="#37336B" stroke-width="1" opacity=".55"/>
+</g>
+<g class="fila" style="animation-delay:0.75s">
+<text x="64" y="380" font-size="21" font-weight="600" fill="#F3F1FF">JavaScript · Tailwind CSS · HTML · CSS</text>
+<text x="600" y="380" font-size="19" fill="#CBC8EE">frontend</text>
+<text class="mono" x="1071" y="378" font-size="14" text-anchor="middle" fill="#A9A5D6">—</text>
+</g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="418.5" rx="22" fill="none" stroke="#37336B" stroke-width="1.5"/>
+</svg>
